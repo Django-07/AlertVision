@@ -1,0 +1,44 @@
+[
+  {
+    "file": "backend/app.py",
+    "original_sha256": "114ff1404443c7c0cc8cef642088dad06780f798d8d67a4514d0ac5482b10d14",
+    "current_sha256": "436401f0fd9fd3bf9f9a25c07cb88fdbb774ecf9e44ef9ebb249833793fd574b",
+    "unchanged": false,
+    "note": "Startup/documentation integrated"
+  },
+  {
+    "file": "backend/model.py",
+    "original_sha256": "916d09cf007fcb74ae33054188ffad71217d4890dd3c6ab7ca3a3273a7b059dd",
+    "current_sha256": "916d09cf007fcb74ae33054188ffad71217d4890dd3c6ab7ca3a3273a7b059dd",
+    "unchanged": true,
+    "note": "Original retained exactly"
+  },
+  {
+    "file": "backend/utils.py",
+    "original_sha256": "5e417f4732745bc6f9623c2946c343e8a21b99e0bfcac5a9d7b739f3d3b2f257",
+    "current_sha256": "5e417f4732745bc6f9623c2946c343e8a21b99e0bfcac5a9d7b739f3d3b2f257",
+    "unchanged": true,
+    "note": "Original retained exactly"
+  },
+  {
+    "file": "backend/requirements.txt",
+    "original_sha256": "98894df5d7b1cc27d16451c25435a5041e895f6de1d52a14b515079b6132d5f2",
+    "current_sha256": "98894df5d7b1cc27d16451c25435a5041e895f6de1d52a14b515079b6132d5f2",
+    "unchanged": true,
+    "note": "Original retained exactly"
+  },
+  {
+    "file": "backend/net/trained_models/its_train.pk",
+    "original_sha256": "7b6ff5871f9b01a6504a7657a846f8cd0b593fcaecc32df663e312fc54095864",
+    "current_sha256": "7b6ff5871f9b01a6504a7657a846f8cd0b593fcaecc32df663e312fc54095864",
+    "unchanged": true,
+    "note": "Original retained exactly"
+  },
+  {
+    "file": "Readme.md",
+    "original_sha256": "f4aab736df02eb9fa22cd444225bdf08684ce3113db56bb5dee1d408515405a1",
+    "current_sha256": "e74906b196a394a79319ffc7fb614ed3733709cd9d57c493acf7426b65d7bdbf",
+    "unchanged": false,
+    "note": "Startup/documentation integrated"
+  }
+]

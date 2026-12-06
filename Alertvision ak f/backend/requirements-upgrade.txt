@@ -1,0 +1,12 @@
+# Windows setup for the separate upgraded copy.
+# Match the original project's image-processing dependency versions.
+# Linux-only CUDA packages from requirements.txt are intentionally not repeated.
+Flask==3.0.3
+Flask-Cors==4.0.1
+numpy==1.26.4
+opencv-python==4.9.0.80
+pillow==11.0.0
+torch==2.5.1
+torchvision==0.20.1
+imageio-ffmpeg==0.6.0
+waitress==3.0.2

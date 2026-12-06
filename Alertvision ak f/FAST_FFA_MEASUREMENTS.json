@@ -1,0 +1,46 @@
+[
+  {
+    "clip": "user-clip",
+    "elapsed_seconds": 37.85554179999599,
+    "model": "ffa",
+    "quality": "demo",
+    "input": {
+      "width": 1280,
+      "height": 720,
+      "fps": 23.429934083785444,
+      "duration": 3.25,
+      "has_audio": true
+    },
+    "output": {
+      "width": 160,
+      "height": 90,
+      "fps": 6.0,
+      "duration": 3.33,
+      "has_audio": true
+    },
+    "frames": 20,
+    "threads_restored": true
+  },
+  {
+    "clip": "included-demo",
+    "elapsed_seconds": 31.41039869999804,
+    "model": "ffa",
+    "quality": "demo",
+    "input": {
+      "width": 640,
+      "height": 360,
+      "fps": 12.0,
+      "duration": 3.0,
+      "has_audio": true
+    },
+    "output": {
+      "width": 160,
+      "height": 90,
+      "fps": 6.0,
+      "duration": 3.0,
+      "has_audio": true
+    },
+    "frames": 18,
+    "threads_restored": true
+  }
+]

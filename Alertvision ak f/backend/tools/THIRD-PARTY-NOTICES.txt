@@ -1,0 +1,16 @@
+FFmpeg for Windows is included for local video processing.
+
+Binary: FFmpeg 7.1 essentials build, gyan.dev
+Obtained unchanged from imageio_ffmpeg-0.7.0-py3-none-win_amd64.whl
+Package source: https://pypi.org/project/imageio-ffmpeg/0.7.0/
+Wrapper source: https://github.com/imageio/imageio-ffmpeg
+FFmpeg upstream and source: https://ffmpeg.org/download.html
+Version 7.1 source: https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz
+Windows build project/configuration: https://www.gyan.dev/ffmpeg/builds/
+
+This binary reports GPL version 3 or later, with external libraries enabled.
+See FFMPEG-LICENSE.txt (binary's own license/build output) and GPL-3.0.txt.
+The separate LICENSE file is the imageio wrapper's BSD license; it does not
+replace the FFmpeg binary's license. No changes were made to the executable.
+
+Original AlertVision code, model and sample media were supplied by the user.

@@ -1,0 +1,59 @@
+__pycache__
+env
+image_dehazed.jpg
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# Python virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+
+# FFmpeg executable
+backend/tools/ffmpeg.exe
+backend/.venv/
+
+# Python environment
+backend/.venv/
+
+# Runtime generated files
+backend/runtime/
+backend/video/input.mp4
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+.env
